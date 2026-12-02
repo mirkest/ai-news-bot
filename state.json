@@ -6,6 +6,7 @@
   "aion-labs/aion-3.5",
   "aion-labs/aion-3.5-mini",
   "aion-labs/aion-rp-llama-3.1-8b",
+  "amazon/ergo-1.0",
   "amazon/nova-2-lite-v1",
   "amazon/nova-lite-v1",
   "amazon/nova-micro-v1",
@@ -410,6 +411,7 @@
   "sao10k/l3.1-euryale-70b",
   "scaledown/extract",
   "scaledown/summarize",
+  "scaledown/toolcall:free",
   "stepfun/step-3.5-flash",
   "stepfun/step-3.7-flash",
   "stepfun/step-5",
@@ -478,6 +480,7 @@
   "z-ai/glm-5.3-flashx-legal",
   "z-ai/glm-5.3-prime",
   "z-ai/glm-5.3:batch",
+  "z-ai/glm-5.4",
   "z-ai/glm-5v-turbo",
   "~anthropic/claude-fable-latest",
   "~anthropic/claude-haiku-latest",
@@ -510,6 +513,7 @@
   "aion-labs/aion-3.5",
   "aion-labs/aion-3.5-mini",
   "aion-labs/aion-rp-llama-3.1-8b",
+  "amazon/ergo-1.0",
   "amazon/nova-2-lite-v1",
   "amazon/nova-lite-v1",
   "amazon/nova-micro-v1",
@@ -815,6 +819,7 @@
   "sao10k/l3.1-euryale-70b",
   "scaledown/extract",
   "scaledown/summarize",
+  "scaledown/toolcall",
   "stepfun/step-3.5-flash",
   "stepfun/step-3.7-flash",
   "stepfun/step-5",
@@ -875,6 +880,7 @@
   "z-ai/glm-5.3-flashx",
   "z-ai/glm-5.3-flashx-legal",
   "z-ai/glm-5.3-prime",
+  "z-ai/glm-5.4",
   "z-ai/glm-5v-turbo",
   "~anthropic/claude-fable-latest",
   "~anthropic/claude-haiku-latest",
@@ -901,180 +907,6 @@
   "~z-ai/glm-latest"
  ],
  "pending": [
-  {
-   "or": "openai/gpt-6.2-sol-pro",
-   "chat_id": "@radar_ai_bo",
-   "message_id": 10,
-   "ts": 1794939014,
-   "model": {
-    "id": "openai/gpt-6.2-sol-pro",
-    "canonical_slug": "openai/gpt-6.2-sol-pro-20261117",
-    "hugging_face_id": null,
-    "name": "OpenAI: GPT-6.2 Sol Pro",
-    "created": 1794938409,
-    "description": "GPT-6.2 Sol Pro is the same underlying model as [GPT-6.2 Sol](https://openrouter.ai/openai/gpt-6.2-sol), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
-    "context_length": 1050000,
-    "architecture": {
-     "modality": "text+image+file->text",
-     "input_modalities": [
-      "file",
-      "image",
-      "text"
-     ],
-     "output_modalities": [
-      "text"
-     ],
-     "tokenizer": "GPT",
-     "instruct_type": null
-    },
-    "pricing": {
-     "prompt": "0.000002",
-     "completion": "0.00001",
-     "web_search": "0.01",
-     "input_cache_read": "0.0000001",
-     "input_cache_write": "0.0000025",
-     "overrides": [
-      {
-       "min_prompt_tokens": 272000,
-       "prompt": "0.000004",
-       "completion": "0.000015",
-       "input_cache_read": "0.0000002",
-       "input_cache_write": "0.000005"
-      }
-     ]
-    },
-    "top_provider": {
-     "context_length": 1050000,
-     "max_completion_tokens": 128000,
-     "is_moderated": true
-    },
-    "per_request_limits": null,
-    "supported_parameters": [
-     "include_reasoning",
-     "max_tokens",
-     "reasoning",
-     "reasoning_effort",
-     "response_format",
-     "seed",
-     "structured_outputs",
-     "tool_choice",
-     "tools",
-     "verbosity"
-    ],
-    "default_parameters": {},
-    "supported_voices": null,
-    "knowledge_cutoff": null,
-    "expiration_date": null,
-    "links": {
-     "details": "/api/v1/models/openai/gpt-6.2-sol-pro-20261117/endpoints"
-    },
-    "endpoints": [
-     "/api/v1/chat/completions",
-     "/api/v1/completions",
-     "/api/v1/messages",
-     "/api/v1/responses"
-    ],
-    "reasoning": {
-     "mandatory": true,
-     "default_enabled": true,
-     "supported_efforts": [
-      "max",
-      "xhigh",
-      "high",
-      "medium",
-      "low"
-     ],
-     "default_effort": "medium"
-    }
-   }
-  },
-  {
-   "or": "openai/gpt-6.2-astra-pro",
-   "chat_id": "@radar_ai_bo",
-   "message_id": 11,
-   "ts": 1794939014,
-   "model": {
-    "id": "openai/gpt-6.2-astra-pro",
-    "canonical_slug": "openai/gpt-6.2-astra-pro-20261117",
-    "hugging_face_id": null,
-    "name": "OpenAI: GPT-6.2 Astra Pro",
-    "created": 1794938432,
-    "description": "GPT-6.2 Astra Pro is the same underlying model as [GPT-6.2 Astra](https://openrouter.ai/openai/gpt-6.2-astra), served with `reasoning.mode` set to `pro` for higher-quality responses on complex tasks. **Cost note:** pro mode spends far more...",
-    "context_length": 1050000,
-    "architecture": {
-     "modality": "text+image+file->text",
-     "input_modalities": [
-      "file",
-      "image",
-      "text"
-     ],
-     "output_modalities": [
-      "text"
-     ],
-     "tokenizer": "GPT",
-     "instruct_type": null
-    },
-    "pricing": {
-     "prompt": "0.000008",
-     "completion": "0.00004",
-     "web_search": "0.01",
-     "input_cache_read": "0.0000004",
-     "input_cache_write": "0.00001",
-     "overrides": [
-      {
-       "min_prompt_tokens": 272000,
-       "prompt": "0.000016",
-       "completion": "0.00006",
-       "input_cache_read": "0.0000008",
-       "input_cache_write": "0.00002"
-      }
-     ]
-    },
-    "top_provider": {
-     "context_length": 1050000,
-     "max_completion_tokens": 128000,
-     "is_moderated": true
-    },
-    "per_request_limits": null,
-    "supported_parameters": [
-     "include_reasoning",
-     "max_tokens",
-     "reasoning",
-     "reasoning_effort",
-     "response_format",
-     "seed",
-     "structured_outputs",
-     "tool_choice",
-     "tools",
-     "verbosity"
-    ],
-    "default_parameters": {},
-    "supported_voices": null,
-    "knowledge_cutoff": null,
-    "expiration_date": null,
-    "links": {
-     "details": "/api/v1/models/openai/gpt-6.2-astra-pro-20261117/endpoints"
-    },
-    "endpoints": [
-     "/api/v1/chat/completions",
-     "/api/v1/completions",
-     "/api/v1/messages",
-     "/api/v1/responses"
-    ],
-    "reasoning": {
-     "mandatory": true,
-     "default_enabled": true,
-     "supported_efforts": [
-      "max",
-      "xhigh",
-      "high",
-      "medium",
-      "low"
-     ],
-     "default_effort": "medium"
-    }
-   }
-  },
   {
    "or": "mistralai/pixtral-large-2502",
    "chat_id": "@radar_ai_bo",
@@ -1131,10 +963,98 @@
      "/api/v1/responses"
     ]
    }
+  },
+  {
+   "or": "z-ai/glm-5.4",
+   "chat_id": "@radar_ai_bo",
+   "message_id": 16,
+   "ts": 1796197763,
+   "model": {
+    "id": "z-ai/glm-5.4",
+    "canonical_slug": "z-ai/glm-5.4-20261202",
+    "hugging_face_id": "zai-org/GLM-5.4",
+    "name": "Z.ai: GLM 5.4",
+    "created": 1796186836,
+    "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+    "context_length": 1048576,
+    "architecture": {
+     "modality": "text+image+video->text",
+     "input_modalities": [
+      "text",
+      "image",
+      "video"
+     ],
+     "output_modalities": [
+      "text"
+     ],
+     "tokenizer": "Other",
+     "instruct_type": null
+    },
+    "pricing": {
+     "prompt": "0.0000014",
+     "completion": "0.0000044",
+     "input_cache_read": "0.00000026"
+    },
+    "top_provider": {
+     "context_length": 1048576,
+     "max_completion_tokens": 943718,
+     "is_moderated": false
+    },
+    "per_request_limits": null,
+    "supported_parameters": [
+     "frequency_penalty",
+     "include_reasoning",
+     "logit_bias",
+     "logprobs",
+     "max_tokens",
+     "min_p",
+     "presence_penalty",
+     "reasoning",
+     "reasoning_effort",
+     "repetition_penalty",
+     "response_format",
+     "seed",
+     "stop",
+     "structured_outputs",
+     "temperature",
+     "tool_choice",
+     "tools",
+     "top_k",
+     "top_logprobs",
+     "top_p"
+    ],
+    "default_parameters": {
+     "temperature": 1,
+     "top_p": 0.95
+    },
+    "supported_voices": null,
+    "knowledge_cutoff": null,
+    "expiration_date": null,
+    "links": {
+     "details": "/api/v1/models/z-ai/glm-5.4-20261202/endpoints"
+    },
+    "endpoints": [
+     "/api/v1/chat/completions",
+     "/api/v1/completions",
+     "/api/v1/messages",
+     "/api/v1/responses"
+    ],
+    "reasoning": {
+     "mandatory": true,
+     "default_enabled": true,
+     "supported_efforts": [
+      "max",
+      "high",
+      "low"
+     ],
+     "default_effort": "max"
+    }
+   }
   }
  ],
  "announced": true,
  "aa_seen": [
+  "amazon/ergo-1.0",
   "anthropic/claude-fable-5.1",
   "anthropic/claude-fable-5.2",
   "anthropic/claude-haiku-4.5",

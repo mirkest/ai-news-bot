@@ -100,6 +100,11 @@
   "org": "baidu"
  },
  {
+  "rank": 82,
+  "name": "Gemini 2.5 Pro",
+  "org": "google"
+ },
+ {
   "rank": 83,
   "name": "GPT-4.5 Preview (2025-02-27)",
   "org": "openai"
@@ -218,6 +223,11 @@
   "rank": 136,
   "name": "Grok 4 (0709)",
   "org": "xai"
+ },
+ {
+  "rank": 137,
+  "name": "Gemini 2.5 Flash",
+  "org": "google"
  },
  {
   "rank": 138,
