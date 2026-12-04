@@ -170,6 +170,7 @@
   "minimax/minimax-m3",
   "minimax/minimax-m3.1-flash",
   "minimax/minimax-m3:batch",
+  "minimax/minimax-m4",
   "mistralai/codestral-2508",
   "mistralai/codestral-2508:batch",
   "mistralai/devstral-2512",
@@ -641,6 +642,7 @@
   "minimax/minimax-m2.7",
   "minimax/minimax-m3",
   "minimax/minimax-m3.1-flash",
+  "minimax/minimax-m4",
   "mistralai/codestral-2508",
   "mistralai/devstral-2512",
   "mistralai/ministral-14b-2512",
@@ -916,75 +918,19 @@
  ],
  "pending": [
   {
-   "or": "mistralai/pixtral-large-2502",
+   "or": "minimax/minimax-m4",
    "chat_id": "@radar_ai_bo",
-   "message_id": 13,
-   "ts": 1795141816,
+   "message_id": 18,
+   "ts": 1796367595,
    "model": {
-    "id": "mistralai/pixtral-large-2502",
-    "canonical_slug": "mistralai/pixtral-large-2502",
-    "hugging_face_id": null,
-    "name": "Mistral: Pixtral Large 2502",
-    "created": 1795135865,
-    "description": "Pixtral Large 2502 is the February 2025 version of Mistral AI's large multimodal model, following [Pixtral Large 2411](https://openrouter.ai/mistralai/pixtral-large-2411). It accepts text and image input, including documents, charts, and natural images,...",
-    "context_length": 128000,
-    "architecture": {
-     "modality": "text+image->text",
-     "input_modalities": [
-      "text",
-      "image"
-     ],
-     "output_modalities": [
-      "text"
-     ],
-     "tokenizer": "Mistral",
-     "instruct_type": null
-    },
-    "pricing": {
-     "prompt": "0.000002",
-     "completion": "0.000006"
-    },
-    "top_provider": {
-     "context_length": 128000,
-     "max_completion_tokens": 102400,
-     "is_moderated": true
-    },
-    "per_request_limits": null,
-    "supported_parameters": [
-     "max_tokens",
-     "stop",
-     "temperature",
-     "top_k",
-     "top_p"
-    ],
-    "default_parameters": {},
-    "supported_voices": null,
-    "knowledge_cutoff": null,
-    "expiration_date": null,
-    "links": {
-     "details": "/api/v1/models/mistralai/pixtral-large-2502/endpoints"
-    },
-    "endpoints": [
-     "/api/v1/chat/completions",
-     "/api/v1/completions",
-     "/api/v1/messages",
-     "/api/v1/responses"
-    ]
-   }
-  },
-  {
-   "or": "z-ai/glm-5.4",
-   "chat_id": "@radar_ai_bo",
-   "message_id": 16,
-   "ts": 1796197763,
-   "model": {
-    "id": "z-ai/glm-5.4",
-    "canonical_slug": "z-ai/glm-5.4-20261202",
-    "hugging_face_id": "zai-org/GLM-5.4",
-    "name": "Z.ai: GLM 5.4",
-    "created": 1796186836,
-    "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
-    "context_length": 1048576,
+    "id": "minimax/minimax-m4",
+    "canonical_slug": "minimax/minimax-m4-20261203",
+    "hugging_face_id": "",
+    "is_open_weight": false,
+    "name": "MiniMax: MiniMax M4",
+    "created": 1796311489,
+    "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
+    "context_length": 1000000,
     "architecture": {
      "modality": "text+image+video->text",
      "input_modalities": [
@@ -999,47 +945,33 @@
      "instruct_type": null
     },
     "pricing": {
-     "prompt": "0.0000014",
-     "completion": "0.0000044",
-     "input_cache_read": "0.00000026"
+     "prompt": "0.0000008",
+     "completion": "0.0000031",
+     "input_cache_read": "0.00000005"
     },
     "top_provider": {
-     "context_length": 1048576,
-     "max_completion_tokens": 943718,
+     "context_length": 1000000,
+     "max_completion_tokens": 524288,
      "is_moderated": false
     },
     "per_request_limits": null,
     "supported_parameters": [
-     "frequency_penalty",
      "include_reasoning",
-     "logit_bias",
-     "logprobs",
      "max_tokens",
-     "min_p",
-     "presence_penalty",
      "reasoning",
      "reasoning_effort",
-     "repetition_penalty",
      "response_format",
-     "seed",
-     "stop",
-     "structured_outputs",
      "temperature",
      "tool_choice",
      "tools",
-     "top_k",
-     "top_logprobs",
      "top_p"
     ],
-    "default_parameters": {
-     "temperature": 1,
-     "top_p": 0.95
-    },
+    "default_parameters": {},
     "supported_voices": null,
     "knowledge_cutoff": null,
     "expiration_date": null,
     "links": {
-     "details": "/api/v1/models/z-ai/glm-5.4-20261202/endpoints"
+     "details": "/api/v1/models/minimax/minimax-m4-20261203/endpoints"
     },
     "endpoints": [
      "/api/v1/chat/completions",
@@ -1049,10 +981,11 @@
     ],
     "reasoning": {
      "mandatory": true,
-     "default_enabled": true,
      "supported_efforts": [
       "max",
+      "xhigh",
       "high",
+      "medium",
       "low"
      ],
      "default_effort": "max"
@@ -1126,6 +1059,7 @@
   "xiaomi/mimo-v2.6-flash",
   "xiaomi/mimo-v2.6-pro",
   "z-ai/glm-5.3",
-  "z-ai/glm-5.3-flash"
+  "z-ai/glm-5.3-flash",
+  "z-ai/glm-5.4"
  ]
 }

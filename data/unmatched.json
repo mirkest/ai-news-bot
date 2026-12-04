@@ -85,6 +85,11 @@
   "org": "openai"
  },
  {
+  "rank": 76,
+  "name": "Step 5 Preview",
+  "org": "stepfun"
+ },
+ {
   "rank": 77,
   "name": "ERNIE-5.0-Preview (1203)",
   "org": "baidu"
