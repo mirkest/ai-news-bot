@@ -23,6 +23,9 @@
   "anthropic/claude-haiku-4.5:batch",
   "anthropic/claude-haiku-5.5",
   "anthropic/claude-haiku-5.5:batch",
+  "anthropic/claude-mythos-5",
+  "anthropic/claude-mythos-5.1",
+  "anthropic/claude-mythos-5.2",
   "anthropic/claude-opus-4.1",
   "anthropic/claude-opus-4.1:batch",
   "anthropic/claude-opus-4.5",
@@ -281,6 +284,7 @@
   "openai/gpt-5.5-pro",
   "openai/gpt-5.5-pro:batch",
   "openai/gpt-5.5:batch",
+  "openai/gpt-5.6-cyber",
   "openai/gpt-5.6-luna",
   "openai/gpt-5.6-luna-pro",
   "openai/gpt-5.6-luna-pro:batch",
@@ -540,6 +544,9 @@
   "anthropic/claude-fable-5.1",
   "anthropic/claude-fable-5.2",
   "anthropic/claude-haiku-5.5",
+  "anthropic/claude-mythos-5",
+  "anthropic/claude-mythos-5.1",
+  "anthropic/claude-mythos-5.2",
   "anthropic/claude-opus-5",
   "anthropic/claude-opus-5.5",
   "anthropic/claude-sonnet-5",
@@ -725,6 +732,7 @@
   "openai/gpt-5.4-pro",
   "openai/gpt-5.5",
   "openai/gpt-5.5-pro",
+  "openai/gpt-5.6-cyber",
   "openai/gpt-5.6-luna",
   "openai/gpt-5.6-luna-pro",
   "openai/gpt-5.6-sol",
@@ -918,83 +926,7 @@
   "~z-ai/glm-flash-latest",
   "~z-ai/glm-latest"
  ],
- "pending": [
-  {
-   "or": "minimax/minimax-m4",
-   "chat_id": "@radar_ai_bo",
-   "message_id": 18,
-   "ts": 1796367595,
-   "model": {
-    "id": "minimax/minimax-m4",
-    "canonical_slug": "minimax/minimax-m4-20261203",
-    "hugging_face_id": "",
-    "is_open_weight": false,
-    "name": "MiniMax: MiniMax M4",
-    "created": 1796311489,
-    "description": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including complex software engineering, long-horizon...",
-    "context_length": 1000000,
-    "architecture": {
-     "modality": "text+image+video->text",
-     "input_modalities": [
-      "text",
-      "image",
-      "video"
-     ],
-     "output_modalities": [
-      "text"
-     ],
-     "tokenizer": "Other",
-     "instruct_type": null
-    },
-    "pricing": {
-     "prompt": "0.0000008",
-     "completion": "0.0000031",
-     "input_cache_read": "0.00000005"
-    },
-    "top_provider": {
-     "context_length": 1000000,
-     "max_completion_tokens": 524288,
-     "is_moderated": false
-    },
-    "per_request_limits": null,
-    "supported_parameters": [
-     "include_reasoning",
-     "max_tokens",
-     "reasoning",
-     "reasoning_effort",
-     "response_format",
-     "temperature",
-     "tool_choice",
-     "tools",
-     "top_p"
-    ],
-    "default_parameters": {},
-    "supported_voices": null,
-    "knowledge_cutoff": null,
-    "expiration_date": null,
-    "links": {
-     "details": "/api/v1/models/minimax/minimax-m4-20261203/endpoints"
-    },
-    "endpoints": [
-     "/api/v1/chat/completions",
-     "/api/v1/completions",
-     "/api/v1/messages",
-     "/api/v1/responses"
-    ],
-    "reasoning": {
-     "mandatory": true,
-     "supported_efforts": [
-      "max",
-      "xhigh",
-      "high",
-      "medium",
-      "low"
-     ],
-     "default_effort": "max"
-    }
-   }
-  }
- ],
+ "pending": [],
  "announced": true,
  "aa_seen": [
   "amazon/ergo-1.0",
@@ -1029,6 +961,7 @@
   "meta/muse-wonder",
   "minimax/minimax-m3",
   "minimax/minimax-m3.1-flash",
+  "minimax/minimax-m4",
   "mistralai/mistral-large-4-0",
   "mistralai/mistral-medium-3-5",
   "mistralai/mistral-small-2603",
