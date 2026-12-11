@@ -75,6 +75,11 @@
   "org": "bytedance"
  },
  {
+  "rank": 66,
+  "name": "Hy3",
+  "org": "tencent"
+ },
+ {
   "rank": 70,
   "name": "DeepSeek-V4-Pro Preview (High)",
   "org": "deepseek"
@@ -143,6 +148,11 @@
   "rank": 101,
   "name": "MiMo-V2.5",
   "org": "xiaomi"
+ },
+ {
+  "rank": 104,
+  "name": "o3 (2025-04-16)",
+  "org": "openai"
  },
  {
   "rank": 105,
