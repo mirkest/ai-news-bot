@@ -140,6 +140,7 @@
   "google/gemma-4-31b-it:tee",
   "google/lyria-3-clip-preview",
   "google/lyria-3-pro-preview",
+  "google/lyria-4",
   "gryphe/mythomax-l2-13b",
   "ibm-granite/granite-4.2-8b",
   "inclusionai/ling-3.0-flash",
@@ -152,6 +153,7 @@
   "inclusionai/lingsante-3.1-air-vl",
   "inference-net/schematron-v2-small",
   "inference-net/schematron-v2-turbo",
+  "juice/juice-1",
   "kt/midm-k-3.0-pro",
   "liquid/lfm-2.5-24b-a2b",
   "liquid/lfm-3-1.7b",
@@ -411,6 +413,7 @@
   "qwen/qwen3.8-27b:batch",
   "qwen/qwen3.8-27b:tee",
   "qwen/qwen3.8-flash",
+  "qwen/qwen3.8-flash-next",
   "qwen/qwen3.8-max-0902",
   "qwen/qwen3.8-max-0902:batch",
   "qwen/qwen3.8-max-prime",
@@ -435,6 +438,7 @@
   "sao10k/l3.1-euryale-70b",
   "scaledown/extract",
   "scaledown/summarize",
+  "scaledown/toolcall-fast:free",
   "scaledown/toolcall:free",
   "stealth/tinsel-alpha",
   "stepfun/step-3.5-flash",
@@ -635,6 +639,7 @@
   "google/gemma-4-31b-it",
   "google/lyria-3-clip-preview",
   "google/lyria-3-pro-preview",
+  "google/lyria-4",
   "gryphe/mythomax-l2-13b",
   "ibm-granite/granite-4.2-8b",
   "inclusionai/ling-3.0-flash",
@@ -646,6 +651,7 @@
   "inclusionai/lingsante-3.1-air-vl",
   "inference-net/schematron-v2-small",
   "inference-net/schematron-v2-turbo",
+  "juice/juice-1",
   "kt/midm-k-3.0-pro",
   "liquid/lfm-2.5-24b-a2b",
   "liquid/lfm-3-1.7b",
@@ -841,6 +847,7 @@
   "qwen/qwen3.8-2.4t-a95b",
   "qwen/qwen3.8-27b",
   "qwen/qwen3.8-flash",
+  "qwen/qwen3.8-flash-next",
   "qwen/qwen3.8-max",
   "qwen/qwen3.8-max-prime",
   "qwen/qwen3.8-omni-flash",
@@ -864,6 +871,7 @@
   "scaledown/extract",
   "scaledown/summarize",
   "scaledown/toolcall",
+  "scaledown/toolcall-fast",
   "stealth/tinsel-alpha",
   "stepfun/step-3.5-flash",
   "stepfun/step-3.7-flash",
@@ -1030,6 +1038,66 @@
      "default_effort": "minimal"
     }
    }
+  },
+  {
+   "or": "google/lyria-4",
+   "chat_id": "@radar_ai_bo",
+   "message_id": 24,
+   "ts": 1797406286,
+   "model": {
+    "id": "google/lyria-4",
+    "canonical_slug": "google/lyria-4-20261215",
+    "hugging_face_id": null,
+    "is_open_weight": false,
+    "name": "Google: Lyria 4",
+    "created": 1797376078,
+    "description": "Full-length songs are priced at $0.10 per song. Lyria 4 is Google's music generation model, available through the Gemini API. Generate full-length songs (45 seconds to 5 minutes) in 48...",
+    "context_length": 1048576,
+    "architecture": {
+     "modality": "text+audio->text+audio",
+     "input_modalities": [
+      "text",
+      "audio"
+     ],
+     "output_modalities": [
+      "text",
+      "audio"
+     ],
+     "tokenizer": "Other",
+     "instruct_type": null
+    },
+    "pricing": {
+     "prompt": "0",
+     "completion": "0",
+     "request": "0.1"
+    },
+    "top_provider": {
+     "context_length": 1048576,
+     "max_completion_tokens": 65536,
+     "is_moderated": false
+    },
+    "per_request_limits": null,
+    "supported_parameters": [
+     "max_tokens",
+     "response_format",
+     "seed",
+     "temperature",
+     "top_p"
+    ],
+    "default_parameters": {},
+    "supported_voices": null,
+    "knowledge_cutoff": null,
+    "expiration_date": null,
+    "links": {
+     "details": "/api/v1/models/google/lyria-4-20261215/endpoints"
+    },
+    "endpoints": [
+     "/api/v1/chat/completions",
+     "/api/v1/completions",
+     "/api/v1/messages",
+     "/api/v1/responses"
+    ]
+   }
   }
  ],
  "announced": true,
@@ -1048,6 +1116,7 @@
   "cohere/north-mini-code:free",
   "deepseek/deepseek-v4-pro-0813",
   "deepseek/deepseek-v4.1-flash-1017",
+  "deepseek/deepseek-v4.1-flash-1214",
   "google/gemini-3.1-flash-lite",
   "google/gemini-3.5-flash-lite",
   "google/gemini-3.8-flash",
@@ -1089,6 +1158,7 @@
   "openai/gpt-6.3-astra",
   "openai/gpt-oss-120b",
   "qwen/qwen3.8-27b",
+  "qwen/qwen3.8-flash-next",
   "qwen/qwen3.8-max-0902",
   "qwen/qwen4-35b-a3b",
   "qwen/qwen4-max",
