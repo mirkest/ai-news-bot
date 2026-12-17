@@ -194,6 +194,8 @@
   "mistralai/ministral-3b-2512",
   "mistralai/ministral-8b-2512",
   "mistralai/ministral-8b-2512:batch",
+  "mistralai/mistral-5-flash",
+  "mistralai/mistral-5-nano",
   "mistralai/mistral-large",
   "mistralai/mistral-large-2407",
   "mistralai/mistral-large-2512",
@@ -687,6 +689,8 @@
   "mistralai/ministral-14b-2512",
   "mistralai/ministral-3b-2512",
   "mistralai/ministral-8b-2512",
+  "mistralai/mistral-5-flash",
+  "mistralai/mistral-5-nano",
   "mistralai/mistral-large",
   "mistralai/mistral-large-2407",
   "mistralai/mistral-large-2512",
@@ -1098,6 +1102,164 @@
      "/api/v1/messages",
      "/api/v1/responses"
     ]
+   }
+  },
+  {
+   "or": "mistralai/mistral-5-flash",
+   "chat_id": "@radar_ai_bo",
+   "message_id": 25,
+   "ts": 1797532764,
+   "model": {
+    "id": "mistralai/mistral-5-flash",
+    "canonical_slug": "mistralai/mistral-5-flash-20261217",
+    "hugging_face_id": null,
+    "is_open_weight": false,
+    "name": "Mistral: Mistral 5 Flash",
+    "created": 1797522689,
+    "description": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads. It offers a 1M-token context window...",
+    "context_length": 1048576,
+    "architecture": {
+     "modality": "text+image->text",
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "output_modalities": [
+      "text"
+     ],
+     "tokenizer": "Mistral",
+     "instruct_type": null
+    },
+    "pricing": {
+     "prompt": "0.000000105",
+     "completion": "0.0000003",
+     "input_cache_read": "0.0000000125"
+    },
+    "top_provider": {
+     "context_length": 1048576,
+     "max_completion_tokens": 262144,
+     "is_moderated": false
+    },
+    "per_request_limits": null,
+    "supported_parameters": [
+     "frequency_penalty",
+     "include_reasoning",
+     "logprobs",
+     "max_tokens",
+     "presence_penalty",
+     "reasoning",
+     "reasoning_effort",
+     "response_format",
+     "seed",
+     "stop",
+     "structured_outputs",
+     "tool_choice",
+     "tools",
+     "top_logprobs",
+     "top_p"
+    ],
+    "default_parameters": {},
+    "supported_voices": null,
+    "knowledge_cutoff": null,
+    "expiration_date": null,
+    "links": {
+     "details": "/api/v1/models/mistralai/mistral-5-flash-20261217/endpoints"
+    },
+    "endpoints": [
+     "/api/v1/chat/completions",
+     "/api/v1/completions",
+     "/api/v1/messages",
+     "/api/v1/responses"
+    ],
+    "reasoning": {
+     "mandatory": true,
+     "default_enabled": true,
+     "supported_efforts": [
+      "max",
+      "high",
+      "low"
+     ],
+     "default_effort": "high"
+    }
+   }
+  },
+  {
+   "or": "mistralai/mistral-5-nano",
+   "chat_id": "@radar_ai_bo",
+   "message_id": 26,
+   "ts": 1797532764,
+   "model": {
+    "id": "mistralai/mistral-5-nano",
+    "canonical_slug": "mistralai/mistral-5-nano-20261217",
+    "hugging_face_id": null,
+    "is_open_weight": false,
+    "name": "Mistral: Mistral 5 Nano",
+    "created": 1797522689,
+    "description": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios. It offers a...",
+    "context_length": 1048576,
+    "architecture": {
+     "modality": "text+image->text",
+     "input_modalities": [
+      "text",
+      "image"
+     ],
+     "output_modalities": [
+      "text"
+     ],
+     "tokenizer": "Mistral",
+     "instruct_type": null
+    },
+    "pricing": {
+     "prompt": "0.0000000525",
+     "completion": "0.00000015",
+     "input_cache_read": "0.00000000625"
+    },
+    "top_provider": {
+     "context_length": 1048576,
+     "max_completion_tokens": 262144,
+     "is_moderated": false
+    },
+    "per_request_limits": null,
+    "supported_parameters": [
+     "frequency_penalty",
+     "include_reasoning",
+     "logprobs",
+     "max_tokens",
+     "presence_penalty",
+     "reasoning",
+     "reasoning_effort",
+     "response_format",
+     "seed",
+     "stop",
+     "structured_outputs",
+     "tool_choice",
+     "tools",
+     "top_logprobs",
+     "top_p"
+    ],
+    "default_parameters": {},
+    "supported_voices": null,
+    "knowledge_cutoff": null,
+    "expiration_date": null,
+    "links": {
+     "details": "/api/v1/models/mistralai/mistral-5-nano-20261217/endpoints"
+    },
+    "endpoints": [
+     "/api/v1/chat/completions",
+     "/api/v1/completions",
+     "/api/v1/messages",
+     "/api/v1/responses"
+    ],
+    "reasoning": {
+     "mandatory": true,
+     "default_enabled": true,
+     "supported_efforts": [
+      "max",
+      "high",
+      "low"
+     ],
+     "default_effort": "high"
+    }
    }
   }
  ],
