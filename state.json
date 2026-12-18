@@ -230,6 +230,7 @@
   "moonshotai/kimi-k3.1-pro",
   "moonshotai/kimi-k3.1-pro:batch",
   "moonshotai/kimi-k3:batch",
+  "moonshotai/kimi-k3:tee",
   "morph/morph-v3-fast",
   "morph/morph-v3-fast:batch",
   "morph/morph-v3-large",
@@ -538,6 +539,7 @@
   "~google/gemini-neon-latest",
   "~google/gemini-pro-latest",
   "~moonshotai/kimi-latest",
+  "~moonshotai/kimi-latest:tee",
   "~moonshotai/kimi-pro-latest",
   "~openai/gpt-astra-latest",
   "~openai/gpt-luna-latest",
@@ -1111,98 +1113,6 @@
      "/api/v1/responses"
     ]
    }
-  },
-  {
-   "or": "google/gemini-helium",
-   "chat_id": "@radar_ai_bo",
-   "message_id": 27,
-   "ts": 1797619792,
-   "model": {
-    "id": "google/gemini-helium",
-    "canonical_slug": "google/gemini-helium-20261218",
-    "hugging_face_id": null,
-    "is_open_weight": false,
-    "name": "Google: Gemini Helium",
-    "created": 1797612338,
-    "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
-    "context_length": 1048576,
-    "architecture": {
-     "modality": "text+image+file+audio+video->text",
-     "input_modalities": [
-      "audio",
-      "file",
-      "image",
-      "text",
-      "video"
-     ],
-     "output_modalities": [
-      "text"
-     ],
-     "tokenizer": "Gemini",
-     "instruct_type": null
-    },
-    "pricing": {
-     "prompt": "0.0000015",
-     "completion": "0.0000075",
-     "image": "0.0000015",
-     "audio": "0.0000015",
-     "input_audio_cache": "0.000000075",
-     "web_search": "0.014",
-     "internal_reasoning": "0.0000075",
-     "input_cache_read": "0.000000075"
-    },
-    "top_provider": {
-     "context_length": 1048576,
-     "max_completion_tokens": 65536,
-     "is_moderated": false
-    },
-    "per_request_limits": null,
-    "supported_parameters": [
-     "include_reasoning",
-     "max_tokens",
-     "reasoning",
-     "reasoning_effort",
-     "response_format",
-     "seed",
-     "stop",
-     "structured_outputs",
-     "temperature",
-     "tool_choice",
-     "tools",
-     "top_p"
-    ],
-    "default_parameters": {
-     "temperature": null,
-     "top_p": null,
-     "top_k": null,
-     "frequency_penalty": null,
-     "presence_penalty": null,
-     "repetition_penalty": null
-    },
-    "supported_voices": null,
-    "knowledge_cutoff": null,
-    "expiration_date": null,
-    "links": {
-     "details": "/api/v1/models/google/gemini-helium-20261218/endpoints"
-    },
-    "endpoints": [
-     "/api/v1/chat/completions",
-     "/api/v1/completions",
-     "/api/v1/messages",
-     "/api/v1/responses"
-    ],
-    "reasoning": {
-     "mandatory": true,
-     "supported_efforts": [
-      "xhigh",
-      "high",
-      "medium",
-      "low",
-      "minimal"
-     ],
-     "default_effort": "medium"
-    }
-   }
   }
  ],
  "announced": true,
@@ -1229,6 +1139,7 @@
   "google/gemini-4-carbon",
   "google/gemini-4-hydrogen",
   "google/gemini-4-neon",
+  "google/gemini-helium",
   "google/gemma-4-26b-a4b-it",
   "google/gemma-4-31b-it",
   "ibm-granite/granite-4.2-8b",
