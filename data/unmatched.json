@@ -1,31 +1,36 @@
 [
  {
-  "rank": 18,
+  "rank": 19,
   "name": "Muse Spark",
   "org": "meta"
  },
  {
-  "rank": 22,
+  "rank": 23,
   "name": "Gemini 3 Pro",
   "org": "google"
  },
  {
-  "rank": 37,
+  "rank": 35,
+  "name": "Muse Ember 1.0 (Max)",
+  "org": "meta"
+ },
+ {
+  "rank": 39,
   "name": "Grok 4.20 Beta 1",
   "org": "xai"
  },
  {
-  "rank": 40,
+  "rank": 42,
   "name": "Qwen3.7-Max-Preview",
   "org": "alibaba"
  },
  {
-  "rank": 42,
+  "rank": 43,
   "name": "GPT-5.5 Instant",
   "org": "openai"
  },
  {
-  "rank": 44,
+  "rank": 46,
   "name": "Gemini 3 Flash",
   "org": "google"
  },
@@ -35,12 +40,12 @@
   "org": "xai"
  },
  {
-  "rank": 48,
+  "rank": 49,
   "name": "Grok 4.20 Multi-Agent Beta (0309)",
   "org": "xai"
  },
  {
-  "rank": 50,
+  "rank": 51,
   "name": "ERNIE 5.1",
   "org": "baidu"
  },
@@ -50,54 +55,49 @@
   "org": "xiaomi"
  },
  {
-  "rank": 53,
-  "name": "Qwen3.5-Max-Preview",
-  "org": "alibaba"
- },
- {
   "rank": 54,
   "name": "Grok 4.1 (Thinking)",
   "org": "xai"
  },
  {
-  "rank": 57,
+  "rank": 55,
+  "name": "Qwen3.5-Max-Preview",
+  "org": "alibaba"
+ },
+ {
+  "rank": 58,
   "name": "DeepSeek-V4-Pro (High, 20260813)",
   "org": "deepseek"
  },
  {
-  "rank": 61,
+  "rank": 62,
   "name": "Qwen3.6-Max-Preview",
   "org": "alibaba"
  },
  {
-  "rank": 65,
+  "rank": 66,
   "name": "Hy3",
   "org": "tencent"
  },
  {
-  "rank": 66,
+  "rank": 67,
   "name": "Dola Seed 2.0 Pro",
   "org": "bytedance"
  },
  {
-  "rank": 72,
+  "rank": 73,
   "name": "DeepSeek-V4-Pro Preview (High)",
   "org": "deepseek"
  },
  {
-  "rank": 75,
+  "rank": 76,
   "name": "GPT-5.3 Chat",
   "org": "openai"
  },
  {
-  "rank": 79,
+  "rank": 80,
   "name": "ERNIE-5.0-Preview (1203)",
   "org": "baidu"
- },
- {
-  "rank": 80,
-  "name": "Step 5 Preview",
-  "org": "stepfun"
  },
  {
   "rank": 81,
@@ -105,74 +105,74 @@
   "org": "xiaomi"
  },
  {
-  "rank": 83,
+  "rank": 82,
+  "name": "Step 5 Preview",
+  "org": "stepfun"
+ },
+ {
+  "rank": 84,
   "name": "ERNIE 5.0 (0110)",
   "org": "baidu"
  },
  {
-  "rank": 84,
+  "rank": 85,
   "name": "Gemini 2.5 Pro",
   "org": "google"
  },
  {
-  "rank": 85,
+  "rank": 86,
   "name": "GPT-4.5 Preview (2025-02-27)",
   "org": "openai"
  },
  {
-  "rank": 87,
+  "rank": 88,
   "name": "ChatGPT-4o Latest (20250326)",
   "org": "openai"
  },
  {
-  "rank": 94,
+  "rank": 95,
   "name": "DeepSeek-V4-Flash Preview (High)",
   "org": "deepseek"
  },
  {
-  "rank": 98,
+  "rank": 99,
   "name": "LongCat-Flash-Chat Exp (2602)",
   "org": "meituan"
  },
  {
-  "rank": 99,
+  "rank": 100,
   "name": "DeepSeek-V4-Flash",
   "org": "deepseek"
  },
  {
-  "rank": 101,
+  "rank": 102,
   "name": "Qwen3-Max-Preview",
   "org": "alibaba"
  },
  {
-  "rank": 102,
+  "rank": 103,
   "name": "MiMo-V2.5",
   "org": "xiaomi"
  },
  {
-  "rank": 106,
+  "rank": 107,
   "name": "o3 (2025-04-16)",
   "org": "openai"
  },
  {
-  "rank": 107,
+  "rank": 108,
   "name": "Grok 4.1 Fast (Reasoning)",
   "org": "xai"
  },
  {
-  "rank": 108,
+  "rank": 109,
   "name": "MiMo-V2-Omni",
   "org": "xiaomi"
  },
  {
-  "rank": 109,
+  "rank": 110,
   "name": "Kimi K2 Thinking Turbo",
   "org": "moonshot"
- },
- {
-  "rank": 110,
-  "name": "amazon-nova-experimental-chat (26-02-10)",
-  "org": "amazon"
  },
  {
   "rank": 111,
@@ -181,16 +181,21 @@
  },
  {
   "rank": 112,
+  "name": "amazon-nova-experimental-chat (26-02-10)",
+  "org": "amazon"
+ },
+ {
+  "rank": 113,
   "name": "GPT-5 Chat",
   "org": "openai"
  },
  {
-  "rank": 114,
+  "rank": 115,
   "name": "Claude Opus 4 (Thinking 16K, 20250514)",
   "org": "anthropic"
  },
  {
-  "rank": 115,
+  "rank": 117,
   "name": "Muse Glimmer",
   "org": "meta"
  },
@@ -200,19 +205,14 @@
   "org": "alibaba"
  },
  {
-  "rank": 122,
+  "rank": 123,
   "name": "Qwen3-235B-A22B-Instruct (2507)",
   "org": "alibaba"
  },
  {
-  "rank": 123,
+  "rank": 124,
   "name": "DeepSeek-R1 (0528)",
   "org": "deepseek"
- },
- {
-  "rank": 124,
-  "name": "Grok 4 Fast (Non-Reasoning)",
-  "org": "xai"
  },
  {
   "rank": 125,
@@ -220,12 +220,17 @@
   "org": "moonshot"
  },
  {
-  "rank": 129,
+  "rank": 126,
+  "name": "Grok 4 Fast (Non-Reasoning)",
+  "org": "xai"
+ },
+ {
+  "rank": 130,
   "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
   "org": "nvidia"
  },
  {
-  "rank": 132,
+  "rank": 133,
   "name": "Mistral Large 3",
   "org": "mistral"
  },
@@ -235,39 +240,39 @@
   "org": "xai"
  },
  {
+  "rank": 137,
+  "name": "GLM-4.5",
+  "org": "zai"
+ },
+ {
   "rank": 138,
   "name": "Grok 4 (0709)",
   "org": "xai"
  },
  {
-  "rank": 139,
+  "rank": 140,
   "name": "Gemini 2.5 Flash",
   "org": "google"
  },
  {
-  "rank": 141,
+  "rank": 142,
   "name": "Hy3 preview",
   "org": "tencent"
  },
  {
-  "rank": 142,
+  "rank": 143,
   "name": "Mistral Medium 3.1 (2508)",
   "org": "mistral"
  },
  {
-  "rank": 144,
+  "rank": 145,
   "name": "Gemini 2.5 Flash Preview (09-2025)",
   "org": "google"
  },
  {
-  "rank": 145,
+  "rank": 146,
   "name": "o1 (2024-12-17)",
   "org": "openai"
- },
- {
-  "rank": 146,
-  "name": "Claude Sonnet 4 (Thinking 32K, 20250514)",
-  "org": "anthropic"
  },
  {
   "rank": 147,
@@ -275,13 +280,13 @@
   "org": "alibaba"
  },
  {
-  "rank": 149,
-  "name": "LongCat-Flash-Chat",
-  "org": "meituan"
+  "rank": 148,
+  "name": "Claude Sonnet 4 (Thinking 32K, 20250514)",
+  "org": "anthropic"
  },
  {
   "rank": 150,
-  "name": "Qwen3-235B-A22B-Thinking (2507)",
-  "org": "alibaba"
+  "name": "LongCat-Flash-Chat",
+  "org": "meituan"
  }
 ]
