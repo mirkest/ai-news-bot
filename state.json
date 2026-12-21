@@ -231,6 +231,7 @@
   "moonshotai/kimi-k3",
   "moonshotai/kimi-k3.1-pro",
   "moonshotai/kimi-k3.1-pro:batch",
+  "moonshotai/kimi-k3.1-pro:tee",
   "moonshotai/kimi-k3:batch",
   "moonshotai/kimi-k3:tee",
   "morph/morph-v3-fast",
@@ -528,6 +529,7 @@
   "z-ai/glm-5.3-prime",
   "z-ai/glm-5.3:batch",
   "z-ai/glm-5.3:free",
+  "z-ai/glm-5.3:tee",
   "z-ai/glm-5.4",
   "z-ai/glm-5v-turbo",
   "~anthropic/claude-fable-latest",
@@ -547,6 +549,7 @@
   "~moonshotai/kimi-latest",
   "~moonshotai/kimi-latest:tee",
   "~moonshotai/kimi-pro-latest",
+  "~moonshotai/kimi-pro-latest:tee",
   "~openai/gpt-astra-latest",
   "~openai/gpt-luna-latest",
   "~openai/gpt-mini-latest",
@@ -558,7 +561,8 @@
   "~z-ai/glm-flash-latest",
   "~z-ai/glm-flash-latest:tee",
   "~z-ai/glm-latest",
-  "~z-ai/glm-latest:free"
+  "~z-ai/glm-latest:free",
+  "~z-ai/glm-latest:tee"
  ],
  "slugs": [
   "aion-labs/aion-2.0",
