@@ -1,6 +1,6 @@
 [
  {
-  "rank": 19,
+  "rank": 20,
   "name": "Muse Spark",
   "org": "meta"
  },
@@ -25,7 +25,7 @@
   "org": "alibaba"
  },
  {
-  "rank": 43,
+  "rank": 45,
   "name": "GPT-5.5 Instant",
   "org": "openai"
  },
@@ -60,7 +60,7 @@
   "org": "xai"
  },
  {
-  "rank": 55,
+  "rank": 56,
   "name": "Qwen3.5-Max-Preview",
   "org": "alibaba"
  },
@@ -70,19 +70,19 @@
   "org": "deepseek"
  },
  {
-  "rank": 62,
+  "rank": 61,
   "name": "Qwen3.6-Max-Preview",
   "org": "alibaba"
  },
  {
   "rank": 66,
-  "name": "Hy3",
-  "org": "tencent"
+  "name": "Dola Seed 2.0 Pro",
+  "org": "bytedance"
  },
  {
   "rank": 67,
-  "name": "Dola Seed 2.0 Pro",
-  "org": "bytedance"
+  "name": "Hy3",
+  "org": "tencent"
  },
  {
   "rank": 73,
@@ -101,13 +101,13 @@
  },
  {
   "rank": 81,
-  "name": "MiMo-V2-Pro",
-  "org": "xiaomi"
+  "name": "Step 5 Preview",
+  "org": "stepfun"
  },
  {
   "rank": 82,
-  "name": "Step 5 Preview",
-  "org": "stepfun"
+  "name": "MiMo-V2-Pro",
+  "org": "xiaomi"
  },
  {
   "rank": 84,
@@ -125,12 +125,12 @@
   "org": "openai"
  },
  {
-  "rank": 88,
+  "rank": 89,
   "name": "ChatGPT-4o Latest (20250326)",
   "org": "openai"
  },
  {
-  "rank": 95,
+  "rank": 96,
   "name": "DeepSeek-V4-Flash Preview (High)",
   "org": "deepseek"
  },
@@ -140,57 +140,57 @@
   "org": "meituan"
  },
  {
-  "rank": 100,
+  "rank": 101,
   "name": "DeepSeek-V4-Flash",
   "org": "deepseek"
  },
  {
-  "rank": 102,
+  "rank": 103,
   "name": "Qwen3-Max-Preview",
   "org": "alibaba"
  },
  {
-  "rank": 103,
+  "rank": 104,
   "name": "MiMo-V2.5",
   "org": "xiaomi"
  },
  {
-  "rank": 107,
+  "rank": 108,
   "name": "o3 (2025-04-16)",
   "org": "openai"
  },
  {
-  "rank": 108,
+  "rank": 109,
   "name": "Grok 4.1 Fast (Reasoning)",
   "org": "xai"
  },
  {
-  "rank": 109,
+  "rank": 110,
   "name": "MiMo-V2-Omni",
   "org": "xiaomi"
  },
  {
-  "rank": 110,
+  "rank": 111,
   "name": "Kimi K2 Thinking Turbo",
   "org": "moonshot"
  },
  {
-  "rank": 111,
+  "rank": 112,
   "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
   "org": "nvidia"
  },
  {
-  "rank": 112,
+  "rank": 113,
   "name": "amazon-nova-experimental-chat (26-02-10)",
   "org": "amazon"
  },
  {
-  "rank": 113,
+  "rank": 114,
   "name": "GPT-5 Chat",
   "org": "openai"
  },
  {
-  "rank": 115,
+  "rank": 116,
   "name": "Claude Opus 4 (Thinking 16K, 20250514)",
   "org": "anthropic"
  },
@@ -200,93 +200,88 @@
   "org": "meta"
  },
  {
-  "rank": 120,
+  "rank": 123,
   "name": "Qwen3-Max (2025-09-23)",
   "org": "alibaba"
  },
  {
-  "rank": 123,
+  "rank": 125,
   "name": "Qwen3-235B-A22B-Instruct (2507)",
   "org": "alibaba"
  },
  {
-  "rank": 124,
+  "rank": 126,
   "name": "DeepSeek-R1 (0528)",
   "org": "deepseek"
  },
  {
-  "rank": 125,
+  "rank": 127,
   "name": "Kimi K2 Preview (0905)",
   "org": "moonshot"
  },
  {
-  "rank": 126,
+  "rank": 128,
   "name": "Grok 4 Fast (Non-Reasoning)",
   "org": "xai"
  },
  {
-  "rank": 130,
+  "rank": 132,
   "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
   "org": "nvidia"
  },
  {
-  "rank": 133,
+  "rank": 134,
   "name": "Mistral Large 3",
   "org": "mistral"
  },
  {
-  "rank": 136,
+  "rank": 139,
   "name": "Grok 3 Preview (02-24)",
   "org": "xai"
  },
  {
-  "rank": 137,
-  "name": "GLM-4.5",
-  "org": "zai"
- },
- {
-  "rank": 138,
+  "rank": 140,
   "name": "Grok 4 (0709)",
   "org": "xai"
  },
  {
-  "rank": 140,
+  "rank": 141,
+  "name": "GLM-4.5",
+  "org": "zai"
+ },
+ {
+  "rank": 142,
   "name": "Gemini 2.5 Flash",
   "org": "google"
  },
  {
-  "rank": 142,
+  "rank": 144,
   "name": "Hy3 preview",
   "org": "tencent"
  },
  {
-  "rank": 143,
+  "rank": 145,
   "name": "Mistral Medium 3.1 (2508)",
   "org": "mistral"
  },
  {
-  "rank": 145,
+  "rank": 147,
   "name": "Gemini 2.5 Flash Preview (09-2025)",
   "org": "google"
  },
  {
-  "rank": 146,
+  "rank": 148,
   "name": "o1 (2024-12-17)",
   "org": "openai"
  },
  {
-  "rank": 147,
+  "rank": 149,
   "name": "Qwen3-235B-A22B (Non-Thinking)",
   "org": "alibaba"
  },
  {
-  "rank": 148,
+  "rank": 150,
   "name": "Claude Sonnet 4 (Thinking 32K, 20250514)",
   "org": "anthropic"
- },
- {
-  "rank": 150,
-  "name": "LongCat-Flash-Chat",
-  "org": "meituan"
  }
 ]
