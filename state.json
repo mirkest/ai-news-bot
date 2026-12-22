@@ -42,6 +42,7 @@
   "anthropic/claude-opus-5.5",
   "anthropic/claude-opus-5.5:batch",
   "anthropic/claude-opus-5.6",
+  "anthropic/claude-opus-5.6:batch",
   "anthropic/claude-opus-5:batch",
   "anthropic/claude-sonnet-4.5",
   "anthropic/claude-sonnet-4.5:batch",
@@ -51,6 +52,7 @@
   "anthropic/claude-sonnet-5.5",
   "anthropic/claude-sonnet-5.5:batch",
   "anthropic/claude-sonnet-5.6",
+  "anthropic/claude-sonnet-5.6:batch",
   "anthropic/claude-sonnet-5:batch",
   "baidu/ernie-5.5-flash-preview",
   "baidu/ernie-5.5-flash-preview:free",
@@ -455,6 +457,7 @@
   "sao10k/l3.1-euryale-70b",
   "scaledown/extract",
   "scaledown/summarize",
+  "scaledown/toolcall-fast",
   "scaledown/toolcall-fast:free",
   "scaledown/toolcall:free",
   "stealth/tinsel-alpha",
@@ -996,84 +999,6 @@
   "~z-ai/glm-latest"
  ],
  "pending": [
-  {
-   "or": "google/gemini-nano-banana-3",
-   "chat_id": "@radar_ai_bo",
-   "message_id": 20,
-   "ts": 1796762156,
-   "model": {
-    "id": "google/gemini-nano-banana-3",
-    "canonical_slug": "google/gemini-nano-banana-3-20261208",
-    "hugging_face_id": null,
-    "is_open_weight": false,
-    "name": "Google: Nano Banana 3",
-    "created": 1796749366,
-    "description": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text....",
-    "context_length": 131072,
-    "architecture": {
-     "modality": "text+image->text+image",
-     "input_modalities": [
-      "image",
-      "text"
-     ],
-     "output_modalities": [
-      "image",
-      "text"
-     ],
-     "tokenizer": "Gemini",
-     "instruct_type": null
-    },
-    "pricing": {
-     "prompt": "0.0000015",
-     "completion": "0.0000075",
-     "image_output": "0.00003",
-     "web_search": "0.014"
-    },
-    "top_provider": {
-     "context_length": 131072,
-     "max_completion_tokens": 65536,
-     "is_moderated": false
-    },
-    "per_request_limits": null,
-    "supported_parameters": [
-     "include_reasoning",
-     "max_tokens",
-     "reasoning",
-     "reasoning_effort",
-     "response_format",
-     "seed",
-     "structured_outputs",
-     "temperature",
-     "tool_choice",
-     "tools",
-     "top_p"
-    ],
-    "default_parameters": {},
-    "supported_voices": null,
-    "knowledge_cutoff": null,
-    "expiration_date": null,
-    "links": {
-     "details": "/api/v1/models/google/gemini-nano-banana-3-20261208/endpoints"
-    },
-    "endpoints": [
-     "/api/v1/chat/completions",
-     "/api/v1/completions",
-     "/api/v1/messages",
-     "/api/v1/responses",
-     "/api/v1/images"
-    ],
-    "reasoning": {
-     "mandatory": false,
-     "default_enabled": true,
-     "supported_efforts": [
-      "high",
-      "minimal",
-      "none"
-     ],
-     "default_effort": "minimal"
-    }
-   }
-  },
   {
    "or": "google/lyria-4",
    "chat_id": "@radar_ai_bo",
