@@ -1,6 +1,6 @@
 [
  {
-  "rank": 20,
+  "rank": 19,
   "name": "Muse Spark",
   "org": "meta"
  },
@@ -15,22 +15,22 @@
   "org": "meta"
  },
  {
-  "rank": 39,
+  "rank": 38,
   "name": "Grok 4.20 Beta 1",
   "org": "xai"
  },
  {
   "rank": 42,
+  "name": "GPT-5.5 Instant",
+  "org": "openai"
+ },
+ {
+  "rank": 44,
   "name": "Qwen3.7-Max-Preview",
   "org": "alibaba"
  },
  {
   "rank": 45,
-  "name": "GPT-5.5 Instant",
-  "org": "openai"
- },
- {
-  "rank": 46,
   "name": "Gemini 3 Flash",
   "org": "google"
  },
@@ -75,52 +75,57 @@
   "org": "alibaba"
  },
  {
-  "rank": 66,
+  "rank": 65,
   "name": "Dola Seed 2.0 Pro",
   "org": "bytedance"
  },
  {
-  "rank": 67,
+  "rank": 66,
   "name": "Hy3",
   "org": "tencent"
  },
  {
-  "rank": 73,
+  "rank": 68,
+  "name": "Kimi K3.2 Flash (Max)",
+  "org": "moonshot"
+ },
+ {
+  "rank": 74,
   "name": "DeepSeek-V4-Pro Preview (High)",
   "org": "deepseek"
  },
  {
-  "rank": 76,
+  "rank": 78,
   "name": "GPT-5.3 Chat",
   "org": "openai"
  },
  {
-  "rank": 80,
+  "rank": 81,
   "name": "ERNIE-5.0-Preview (1203)",
   "org": "baidu"
  },
  {
-  "rank": 81,
+  "rank": 82,
   "name": "Step 5 Preview",
   "org": "stepfun"
  },
  {
-  "rank": 82,
+  "rank": 83,
   "name": "MiMo-V2-Pro",
   "org": "xiaomi"
  },
  {
-  "rank": 84,
+  "rank": 85,
   "name": "ERNIE 5.0 (0110)",
   "org": "baidu"
  },
  {
-  "rank": 85,
+  "rank": 86,
   "name": "Gemini 2.5 Pro",
   "org": "google"
  },
  {
-  "rank": 86,
+  "rank": 87,
   "name": "GPT-4.5 Preview (2025-02-27)",
   "org": "openai"
  },
@@ -130,54 +135,49 @@
   "org": "openai"
  },
  {
-  "rank": 96,
+  "rank": 97,
   "name": "DeepSeek-V4-Flash Preview (High)",
   "org": "deepseek"
  },
  {
-  "rank": 99,
+  "rank": 101,
   "name": "LongCat-Flash-Chat Exp (2602)",
   "org": "meituan"
  },
  {
-  "rank": 101,
+  "rank": 102,
   "name": "DeepSeek-V4-Flash",
   "org": "deepseek"
  },
  {
-  "rank": 103,
+  "rank": 104,
   "name": "Qwen3-Max-Preview",
   "org": "alibaba"
  },
  {
-  "rank": 104,
+  "rank": 105,
   "name": "MiMo-V2.5",
   "org": "xiaomi"
  },
  {
-  "rank": 108,
+  "rank": 109,
   "name": "o3 (2025-04-16)",
   "org": "openai"
  },
  {
-  "rank": 109,
+  "rank": 110,
   "name": "Grok 4.1 Fast (Reasoning)",
   "org": "xai"
  },
  {
-  "rank": 110,
+  "rank": 111,
   "name": "MiMo-V2-Omni",
   "org": "xiaomi"
  },
  {
-  "rank": 111,
+  "rank": 112,
   "name": "Kimi K2 Thinking Turbo",
   "org": "moonshot"
- },
- {
-  "rank": 112,
-  "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
-  "org": "nvidia"
  },
  {
   "rank": 113,
@@ -190,17 +190,22 @@
   "org": "openai"
  },
  {
-  "rank": 116,
+  "rank": 115,
+  "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
+  "org": "nvidia"
+ },
+ {
+  "rank": 117,
   "name": "Claude Opus 4 (Thinking 16K, 20250514)",
   "org": "anthropic"
  },
  {
-  "rank": 117,
+  "rank": 118,
   "name": "Muse Glimmer",
   "org": "meta"
  },
  {
-  "rank": 123,
+  "rank": 124,
   "name": "Qwen3-Max (2025-09-23)",
   "org": "alibaba"
  },
@@ -215,22 +220,22 @@
   "org": "deepseek"
  },
  {
-  "rank": 127,
-  "name": "Kimi K2 Preview (0905)",
+  "rank": 128,
+  "name": "Kimi K2 Preview (0711)",
   "org": "moonshot"
  },
  {
-  "rank": 128,
+  "rank": 129,
   "name": "Grok 4 Fast (Non-Reasoning)",
   "org": "xai"
  },
  {
-  "rank": 132,
+  "rank": 133,
   "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
   "org": "nvidia"
  },
  {
-  "rank": 134,
+  "rank": 136,
   "name": "Mistral Large 3",
   "org": "mistral"
  },
@@ -250,7 +255,7 @@
   "org": "zai"
  },
  {
-  "rank": 142,
+  "rank": 143,
   "name": "Gemini 2.5 Flash",
   "org": "google"
  },
@@ -260,24 +265,19 @@
   "org": "tencent"
  },
  {
-  "rank": 145,
+  "rank": 146,
   "name": "Mistral Medium 3.1 (2508)",
   "org": "mistral"
  },
  {
-  "rank": 147,
+  "rank": 148,
   "name": "Gemini 2.5 Flash Preview (09-2025)",
   "org": "google"
  },
  {
-  "rank": 148,
+  "rank": 149,
   "name": "o1 (2024-12-17)",
   "org": "openai"
- },
- {
-  "rank": 149,
-  "name": "Qwen3-235B-A22B (Non-Thinking)",
-  "org": "alibaba"
  },
  {
   "rank": 150,
