@@ -155,6 +155,11 @@
   "org": "xiaomi"
  },
  {
+  "rank": 108,
+  "name": "Gemini 3.1 Flash-Lite Preview",
+  "org": "google"
+ },
+ {
   "rank": 111,
   "name": "o3 (2025-04-16)",
   "org": "openai"
