@@ -10,17 +10,17 @@
   "org": "google"
  },
  {
-  "rank": 37,
+  "rank": 38,
   "name": "Muse Ember 1.0 (Max)",
   "org": "meta"
  },
  {
-  "rank": 41,
+  "rank": 40,
   "name": "Grok 4.20 Beta 1",
   "org": "xai"
  },
  {
-  "rank": 44,
+  "rank": 45,
   "name": "GPT-5.5 Instant",
   "org": "openai"
  },
@@ -70,7 +70,7 @@
   "org": "deepseek"
  },
  {
-  "rank": 65,
+  "rank": 64,
   "name": "Qwen3.6-Max-Preview",
   "org": "alibaba"
  },
@@ -85,7 +85,7 @@
   "org": "tencent"
  },
  {
-  "rank": 74,
+  "rank": 76,
   "name": "DeepSeek-V4-Pro Preview (High)",
   "org": "deepseek"
  },
@@ -95,32 +95,32 @@
   "org": "openai"
  },
  {
-  "rank": 83,
+  "rank": 84,
   "name": "ERNIE-5.0-Preview (1203)",
   "org": "baidu"
  },
  {
-  "rank": 84,
+  "rank": 85,
   "name": "Step 5 Preview",
   "org": "stepfun"
  },
  {
-  "rank": 85,
+  "rank": 86,
   "name": "MiMo-V2-Pro",
   "org": "xiaomi"
  },
  {
-  "rank": 87,
+  "rank": 88,
   "name": "ERNIE 5.0 (0110)",
   "org": "baidu"
  },
  {
-  "rank": 88,
+  "rank": 89,
   "name": "Gemini 2.5 Pro",
   "org": "google"
  },
  {
-  "rank": 89,
+  "rank": 90,
   "name": "GPT-4.5 Preview (2025-02-27)",
   "org": "openai"
  },
@@ -130,123 +130,118 @@
   "org": "openai"
  },
  {
-  "rank": 99,
+  "rank": 100,
   "name": "DeepSeek-V4-Flash Preview (High)",
   "org": "deepseek"
  },
  {
-  "rank": 103,
+  "rank": 104,
   "name": "LongCat-Flash-Chat Exp (2602)",
   "org": "meituan"
  },
  {
-  "rank": 104,
+  "rank": 105,
   "name": "DeepSeek-V4-Flash",
   "org": "deepseek"
  },
  {
-  "rank": 106,
+  "rank": 107,
   "name": "Qwen3-Max-Preview",
   "org": "alibaba"
  },
  {
-  "rank": 107,
+  "rank": 108,
   "name": "MiMo-V2.5",
   "org": "xiaomi"
  },
  {
-  "rank": 108,
+  "rank": 109,
   "name": "Gemini 3.1 Flash-Lite Preview",
   "org": "google"
  },
  {
-  "rank": 111,
+  "rank": 112,
   "name": "o3 (2025-04-16)",
   "org": "openai"
  },
  {
-  "rank": 112,
+  "rank": 113,
   "name": "Grok 4.1 Fast (Reasoning)",
   "org": "xai"
  },
  {
-  "rank": 113,
+  "rank": 114,
   "name": "MiMo-V2-Omni",
   "org": "xiaomi"
  },
  {
-  "rank": 114,
+  "rank": 115,
   "name": "Kimi K2 Thinking Turbo",
   "org": "moonshot"
  },
  {
-  "rank": 115,
+  "rank": 116,
   "name": "amazon-nova-experimental-chat (26-02-10)",
   "org": "amazon"
  },
  {
-  "rank": 116,
+  "rank": 117,
   "name": "GPT-5 Chat",
   "org": "openai"
  },
  {
-  "rank": 117,
+  "rank": 118,
   "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B (NVFP4)",
   "org": "nvidia"
  },
  {
-  "rank": 118,
+  "rank": 119,
   "name": "Claude Opus 4 (Thinking 16K, 20250514)",
   "org": "anthropic"
  },
  {
-  "rank": 120,
+  "rank": 121,
   "name": "Muse Glimmer",
   "org": "meta"
  },
  {
-  "rank": 125,
+  "rank": 127,
   "name": "Qwen3-Max (2025-09-23)",
   "org": "alibaba"
  },
  {
-  "rank": 127,
+  "rank": 128,
   "name": "Qwen3-235B-A22B-Instruct (2507)",
   "org": "alibaba"
  },
  {
-  "rank": 128,
+  "rank": 129,
   "name": "DeepSeek-R1 (0528)",
   "org": "deepseek"
  },
  {
-  "rank": 130,
-  "name": "Kimi K2 Preview (0905)",
+  "rank": 131,
+  "name": "Kimi K2 Preview (0711)",
   "org": "moonshot"
  },
  {
-  "rank": 131,
+  "rank": 132,
   "name": "Grok 4 Fast (Non-Reasoning)",
   "org": "xai"
  },
  {
-  "rank": 135,
+  "rank": 136,
   "name": "NVIDIA-Nemotron-3.5-Super-VL-120B-A12B (NVFP4)",
   "org": "nvidia"
  },
  {
-  "rank": 138,
+  "rank": 139,
   "name": "Mistral Large 3",
   "org": "mistral"
  },
  {
-  "rank": 141,
-  "name": "Grok 3 Preview (02-24)",
-  "org": "xai"
- },
- {
   "rank": 142,
-  "name": "Grok 4 (0709)",
+  "name": "Grok 3 Preview (02-24)",
   "org": "xai"
  },
  {
@@ -255,23 +250,23 @@
   "org": "zai"
  },
  {
-  "rank": 145,
+  "rank": 144,
+  "name": "Grok 4 (0709)",
+  "org": "xai"
+ },
+ {
+  "rank": 146,
   "name": "Gemini 2.5 Flash",
   "org": "google"
  },
  {
-  "rank": 146,
+  "rank": 148,
   "name": "Hy3 preview",
   "org": "tencent"
  },
  {
-  "rank": 148,
+  "rank": 149,
   "name": "Mistral Medium 3.1 (2508)",
   "org": "mistral"
- },
- {
-  "rank": 150,
-  "name": "Gemini 2.5 Flash Preview (09-2025)",
-  "org": "google"
  }
 ]
